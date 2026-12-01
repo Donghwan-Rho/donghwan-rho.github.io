@@ -8,7 +8,7 @@ profile:
   align: right
   image: profile_3.jpg
   image_circular: false # crops the image to make it circular
-  more_info: 
+  more_info:
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: false # includes social icons at the bottom of the page
@@ -23,9 +23,11 @@ latest_posts:
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 10 # leave blank to include all the blog posts
 ---
+
 Hello. I am currently a Staff Engineer at [Samsung Electronics](https://www.samsung.com/sec/about-us/company-info/). I received my Ph.D. in [Department of Mathematical Sciences, Seoul National University](https://www.math.snu.ac.kr/) under the supervision of [Ernest K. Ryu](https://ernestryu.com/).
 
 I am interested in:
+
 <ul class="interest-list">
   <li>Efficient implementations of language models under Homomorphic Encryption (especially CKKS)</li>
   <li>Mathematical reasoning of LLMs</li>

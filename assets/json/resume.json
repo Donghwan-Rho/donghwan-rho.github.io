@@ -26,24 +26,17 @@
     {
       "name": "PPML",
       "icon": "fa-solid fa-tag",
-      "keywords": [
-        "Homomorphic encryption",
-        "Efficient implements of LLMs under HE"
-      ]
+      "keywords": ["Homomorphic encryption", "Efficient implements of LLMs under HE"]
     },
     {
       "name": "Reasoning",
       "icon": "fa-solid fa-tag",
-      "keywords": [
-        "Reasoning of LLMs"
-      ]
+      "keywords": ["Reasoning of LLMs"]
     },
     {
       "name": "Data Valuation",
       "icon": "fa-solid fa-tag",
-      "keywords": [
-        "Data valuation via Shapley value"
-      ]
+      "keywords": ["Data valuation via Shapley value"]
     }
   ],
   "education": [
@@ -67,11 +60,7 @@
       "startDate": "15-03",
       "endDate": "21.02",
       "score": "10",
-      "courses": [
-        "Graduated 1st in Class",
-        "Secondary Mathematics Teacher Certificate",
-        "(Mandatory) Military Service: May 2017 - Jan. 2019"
-      ]
+      "courses": ["Graduated 1st in Class", "Secondary Mathematics Teacher Certificate", "(Mandatory) Military Service: May 2017 - Jan. 2019"]
     }
   ],
   "publications": [
@@ -156,9 +145,11 @@
       "url": "https://www.math.snu.ac.kr/bbs/board.php?bo_table=Math_Event&wr_id=81&year=2025&month=11&day=12",
       "date": "2025-11",
       "summary": "",
-      "highlights": ["Implementing Efficient Language Models under Homomorphic Encryption", 
-                    "<a href='https://abstractnonsense.xyz/micro-blog/2025-11-11-implementing-efficient-language-models-under-homomorphic-encryption/'>Blog post</a> (Thanks to <a href='https://www.linkedin.com/in/y-frenkel/?originalSubdomain=au'>Yossi Frenkel</a>)",
-                    "<a href='/assets/pdf/RMS_HE+LLM.pdf'>Slides</a>"]
+      "highlights": [
+        "Implementing Efficient Language Models under Homomorphic Encryption",
+        "<a href='https://abstractnonsense.xyz/micro-blog/2025-11-11-implementing-efficient-language-models-under-homomorphic-encryption/'>Blog post</a> (Thanks to <a href='https://www.linkedin.com/in/y-frenkel/?originalSubdomain=au'>Yossi Frenkel</a>)",
+        "<a href='/assets/pdf/RMS_HE+LLM.pdf'>Slides</a>"
+      ]
     },
     {
       "name": "Contributed Talk",
@@ -210,7 +201,10 @@
       "startDate": "21-09",
       "endDate": "26-02",
       "summary": "",
-      "highlights": ["Matched tutors and tutees for the Basic Calculus peer tutoring program.", "Managed program logistics to ensure efficient operation."]
+      "highlights": [
+        "Matched tutors and tutees for the Basic Calculus peer tutoring program.",
+        "Managed program logistics to ensure efficient operation."
+      ]
     },
     {
       "name": "Head TA, Instructor",
@@ -219,7 +213,11 @@
       "startDate": "2023",
       "endDate": "2026",
       "summary": "",
-      "highlights": ["Managed logistics of the mathematics program for freshman undergraduate.", "Gave lectures.", "Winter 2025, Winter 2024, Winter 2023"]
+      "highlights": [
+        "Managed logistics of the mathematics program for freshman undergraduate.",
+        "Gave lectures.",
+        "Winter 2025, Winter 2024, Winter 2023"
+      ]
     },
     {
       "name": "Instructor",
@@ -231,7 +229,6 @@
         "English Course",
         "<a href='https://www.math.snu.ac.kr/bbs/board.php?bo_table=Math_Grad_Board&wr_id=141&sca=%EC%9A%B0%EC%88%98TA&year=2025&month=8&day=28'>Outstanding TA</a>"
       ]
-
     },
     {
       "name": "",
@@ -302,9 +299,7 @@
       "name": "Python",
       "level": "Master",
       "icon": "fa-solid fa-hashtag",
-      "keywords": [
-        "PyTorch"
-      ]
+      "keywords": ["PyTorch"]
     },
     {
       "name": "LaTex",
@@ -312,7 +307,6 @@
       "icon": "fa-solid fa-hashtag",
       "keywords": ""
     }
-    
   ],
   "languages": [
     {
